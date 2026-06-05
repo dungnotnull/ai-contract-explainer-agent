@@ -1,0 +1,46 @@
+contract_type: "Employment Contract"
+governing_law: "Common law principles + applicable state/federal employment statutes"
+effective_date: "N/A — jurisdiction dependent"
+
+minimum_standards:
+  probation_period:
+    note: "Typical probation periods are 30-90 days; anything over 6 months is unusual"
+    minimum_wage: "Must meet federal/state minimum wage requirements"
+
+  working_hours:
+    note: "Standard full-time is 35-40 hours/week; overtime rules vary by jurisdiction"
+    overtime_note: "Non-exempt employees generally entitled to 1.5x pay for hours over 40/week"
+
+  termination_notice:
+    at_will_note: "Most US employment is at-will — either party can terminate at any time"
+    contract_note: "Fixed-term contracts require notice as specified, typically 2-4 weeks"
+    wrongful_termination: "Cannot terminate for discriminatory reasons or in retaliation"
+
+  mandatory_benefits:
+    note: "Health insurance, retirement, unemployment insurance requirements vary by jurisdiction and employer size"
+
+illegal_clauses:
+  - description: "Penalizing an employee financially for resigning"
+    law_article: "May violate state labor codes and public policy"
+    severity: ILLEGAL
+    note: "Cannot charge employees a penalty for leaving — this is generally unenforceable"
+
+  - description: "Requiring deposits or fees from employees as a condition of employment"
+    severity: ILLEGAL
+    note: "Employers cannot charge employees for the right to work"
+
+  - description: "Discriminatory hiring or termination clauses"
+    law_article: "Title VII, ADA, ADEA, and state equivalents"
+    severity: ILLEGAL
+
+  - description: "Wages below legal minimum"
+    law_article: "FLSA and state minimum wage laws"
+    severity: ILLEGAL
+    note: "Federal minimum wage: $7.25/hr; many states are significantly higher"
+
+commonly_unfair_not_illegal:
+  - description: "Excessively long non-compete clauses (>1 year)"
+    note: "Courts often refuse to enforce non-competes over 12 months without geographic limits and compensation"
+
+  - description: "Probation period > 90 days for non-executive roles"
+    note: "Legal but unusual — standard is 30-90 days"

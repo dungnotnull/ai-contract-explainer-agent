@@ -1,0 +1,87 @@
+entries:
+  - legal: "force majeure"
+    plain: "events beyond anyone's control (like natural disasters, war, pandemics)"
+    domain: [general]
+    example_usage: "Force majeure clause → If something beyond anyone's control like a natural disaster happens..."
+
+  - legal: "termination for convenience"
+    plain: "either side can end the contract at any time without needing a reason"
+    domain: [general]
+
+  - legal: "liquidated damages"
+    plain: "a fixed amount you agree to pay if you break the contract — set in advance"
+    domain: [general]
+
+  - legal: "indemnification"
+    plain: "you agree to cover the other party's losses if something goes wrong"
+    domain: [general]
+
+  - legal: "dispute resolution"
+    plain: "how disagreements between the parties get settled"
+    domain: [general]
+
+  - legal: "term of agreement"
+    plain: "how long the contract lasts"
+    domain: [general]
+
+  - legal: "automatic renewal"
+    plain: "the contract renews itself without anyone signing again"
+    domain: [rental, service]
+    warning: "Be careful: you could be locked in without realizing it"
+
+  - legal: "reducing balance interest"
+    plain: "interest calculated on the remaining amount you actually owe"
+    domain: [loan]
+
+  - legal: "flat rate interest"
+    plain: "interest calculated on the full original loan amount even after you've paid some back"
+    domain: [loan]
+    warning: "This method costs you much more as a borrower"
+
+  - legal: "non-compete clause"
+    plain: "a promise not to work for a competitor after leaving"
+    domain: [labor, service]
+
+  - legal: "intellectual property rights"
+    plain: "who owns the rights to work created during the contract"
+    domain: [service, labor]
+
+  - legal: "limitation of liability"
+    plain: "a cap on how much one party can be held responsible for"
+    domain: [general]
+
+  - legal: "reservation of rights"
+    plain: "one party keeps the right to take certain actions"
+    domain: [general]
+
+  - legal: "security deposit"
+    plain: "money you pay upfront that should be returned if you meet the terms"
+    domain: [rental]
+
+  - legal: "earnest money"
+    plain: "a deposit showing you're serious — may be kept if you back out"
+    domain: [rental]
+
+  - legal: "normal wear and tear"
+    plain: "damage from normal use over time — not your fault"
+    domain: [rental]
+
+  - legal: "performance of obligations"
+    plain: "doing what you promised to do in the contract"
+    domain: [general]
+
+  - legal: "breach of contract"
+    plain: "failing to do what you agreed to do"
+    domain: [general]
+
+  - legal: "consideration"
+    plain: "what each party gives or promises in exchange"
+    domain: [general]
+
+  - legal: "severability"
+    plain: "if one part is invalid, the rest of the contract still stands"
+    domain: [general]
+
+  - legal: "governing law"
+    plain: "which jurisdiction's laws apply to this contract"
+    domain: [general]

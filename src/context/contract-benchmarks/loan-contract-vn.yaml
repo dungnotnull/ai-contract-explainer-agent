@@ -1,0 +1,38 @@
+contract_type: "Consumer Loan Agreement"
+governing_law: "Truth in Lending Act (TILA) + state usury laws + CFPB regulations"
+effective_date: "N/A — jurisdiction dependent"
+
+minimum_standards:
+  interest_rate_caps:
+    federal_note: "No federal cap for most consumer loans from licensed lenders"
+    state_usury: "State usury laws may cap rates — typically 10-36% depending on state"
+    payday_loans: "Heavily regulated; many states cap at 36% APR or ban entirely"
+
+  interest_calculation_methods:
+    simple_interest:
+      description: "Interest on the remaining principal only"
+      advantage: "BETTER for borrower — interest decreases as you pay down"
+
+    precomputed_interest:
+      description: "Total interest calculated upfront on the full amount"
+      disadvantage: "WORSE for borrower — you pay interest on money you've already returned"
+      note: "Actual APR can be nearly double what the contract states"
+
+  disclosure_requirements:
+    note: "TILA requires lenders to disclose APR, total cost, payment schedule, and prepayment penalties clearly"
+
+illegal_clauses:
+  - description: "APR exceeding state usury limits"
+    severity: ILLEGAL
+    note: "Excess interest may be void and subject to penalties"
+
+  - description: "Compound interest on late fees (charging interest on interest)"
+    severity: GENERALLY_ILLEGAL
+    note: "Many states prohibit or limit this practice"
+
+commonly_unfair_not_illegal:
+  - description: "Excessive prepayment penalties"
+    note: "Legal in some states but should be clearly disclosed; negotiate lower penalties"
+
+  - description: "Mandatory insurance bundled without clear disclosure"
+    note: "Must be itemized clearly in the total cost of credit"

@@ -1,0 +1,16 @@
+{
+  "name": "Contract Explainer — Understand what you're signing",
+  "short_name": "Contract Explainer",
+  "description": "AI explains contracts in plain everyday language — know exactly what you're signing",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f0",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "lang": "en-US",
+  "categories": ["utilities", "productivity"]
+}

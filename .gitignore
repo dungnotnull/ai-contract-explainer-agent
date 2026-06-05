@@ -1,0 +1,12 @@
+node_modules/
+.next/
+dist/
+.env
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+metrics.json
+

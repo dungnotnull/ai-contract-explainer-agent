@@ -1,0 +1,33 @@
+contract_type: "Service Agreement"
+governing_law: "Common law contract principles + UCC if goods involved"
+effective_date: "N/A — jurisdiction dependent"
+
+minimum_standards:
+  payment_terms:
+    note: "Should clearly state: amount, schedule, and conditions for payment"
+
+  scope_of_work:
+    note: "Must clearly define deliverables, timeline, and acceptance criteria"
+
+  ip_ownership:
+    default: "Client typically owns work product created under the agreement"
+    exception: "Contractor may retain ownership of pre-existing tools and methods"
+
+  termination:
+    note: "Should specify: notice period, payment for work completed, transition assistance"
+
+illegal_clauses:
+  - description: "Complete waiver of liability for gross negligence or willful misconduct"
+    severity: ILLEGAL
+    note: "Courts generally won't enforce waivers for intentional harm or gross negligence"
+
+  - description: "Unconscionable payment terms (e.g., net-180 days)"
+    severity: "May be unenforceable if unconscionable"
+    note: "Standard commercial terms are net-30; net-90+ is unusual for small contractors"
+
+commonly_unfair_not_illegal:
+  - description: "Overly broad non-compete clauses"
+    note: "Should be limited in time, geography, and scope to be enforceable"
+
+  - description: "Unlimited indemnification without cap"
+    note: "Standard practice includes a cap tied to contract value"

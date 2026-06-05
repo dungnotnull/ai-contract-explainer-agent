@@ -1,0 +1,32 @@
+contract_type: "COMMERCIAL_LEASE"
+
+patterns:
+  - id: "comlease_unilateral_termination"
+    trigger_phrase: "termination without cause"
+    default_risk: "HIGH"
+    quick_explanation: "Landlord can terminate without cause on vague grounds — risk of losing your business location"
+    context_dependent: true
+
+  - id: "comlease_renovation_loss"
+    trigger_phrase: "improvements"
+    default_risk: "HIGH"
+    quick_explanation: "Renovation costs lost at lease end without reimbursement agreement"
+    context_dependent: true
+
+  - id: "comlease_rent_escalation"
+    trigger_phrase: "escalation"
+    default_risk: "MEDIUM"
+    quick_explanation: "Rent escalation above CPI/inflation — costs growing faster than revenue potential"
+    context_dependent: true
+
+  - id: "comlease_no_business_pause"
+    trigger_phrase: "continuous operation"
+    default_risk: "MEDIUM"
+    quick_explanation: "Continuous operation clause — no allowance for renovations or holidays"
+    context_dependent: true
+
+  - id: "comlease_deposit_seizure"
+    trigger_phrase: "deposit"
+    default_risk: "HIGH"
+    quick_explanation: "Overly easy deposit forfeiture conditions — especially dangerous with large commercial deposits"
+    context_dependent: true

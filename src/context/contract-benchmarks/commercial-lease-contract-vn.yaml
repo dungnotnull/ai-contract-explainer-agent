@@ -1,0 +1,34 @@
+contract_type: "Commercial Lease Agreement"
+governing_law: "State commercial landlord-tenant laws + UCC"
+effective_date: "N/A — jurisdiction dependent"
+
+minimum_standards:
+  lease_duration:
+    note: "Typically 3-10 years; no statutory minimum/maximum for commercial"
+
+  rent_escalation:
+    note: "Annual increases should be clearly defined — typically 3-5% or CPI-based"
+
+  renovation:
+    note: "Who pays for improvements; who owns fixtures at end of lease"
+
+  permitted_use:
+    note: "What business activities are allowed; exclusivity provisions"
+
+  assignment_and_sublease:
+    note: "Whether tenant can transfer or sublet — usually requires landlord consent"
+
+illegal_clauses:
+  - description: "Rent increases beyond what the lease allows"
+    severity: ILLEGAL
+
+  - description: "Constructive eviction through utility shutoff"
+    severity: ILLEGAL
+    note: "Illegal in all jurisdictions — can trigger damages"
+
+commonly_unfair_not_illegal:
+  - description: "Security deposit > 6 months' rent"
+    note: "Unusual for commercial — negotiate 1-3 months"
+
+  - description: "No allowance for business interruption or renovation downtime"
+    note: "Should include reasonable periods for repairs and holidays"

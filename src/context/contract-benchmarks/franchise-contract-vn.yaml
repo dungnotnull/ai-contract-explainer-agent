@@ -1,0 +1,35 @@
+contract_type: "Franchise Agreement"
+governing_law: "FTC Franchise Rule (US) + state franchise laws"
+effective_date: "N/A — jurisdiction dependent"
+
+minimum_standards:
+  franchise_disclosure:
+    note: "FTC requires a Franchise Disclosure Document (FDD) at least 14 days before signing"
+
+  territory_rights:
+    note: "Must clearly define: exclusive or non-exclusive territory, protected or open"
+
+  fee_structure:
+    note: "Initial franchise fee, ongoing royalties (typically 4-8% of revenue), marketing fund contributions"
+
+  contract_duration:
+    note: "Typically 5-20 years; should be long enough to recoup initial investment"
+
+  renewal_terms:
+    note: "Conditions for renewal must be clear — including any renewal fees and updated terms"
+
+illegal_clauses:
+  - description: "Mandatory purchases from franchisor at above-market prices"
+    law_article: "May violate antitrust laws"
+    severity: ILLEGAL
+
+  - description: "Fraudulent earnings claims without substantiation"
+    law_article: "FTC Franchise Rule §436"
+    severity: ILLEGAL
+
+commonly_unfair_not_illegal:
+  - description: "Excessive non-compete post-termination (>2 years)"
+    note: "Courts may not enforce overly broad non-competes"
+
+  - description: "Unilateral right to change operating standards"
+    note: "Can increase costs for franchisee — negotiate limits on cost impact"

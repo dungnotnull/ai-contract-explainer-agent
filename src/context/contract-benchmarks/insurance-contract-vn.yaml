@@ -1,0 +1,32 @@
+contract_type: "Insurance Policy"
+governing_law: "State insurance codes + NAIC model regulations"
+effective_date: "N/A — jurisdiction dependent"
+
+minimum_standards:
+  disclosure_obligation:
+    note: "Insurer must clearly explain coverage, conditions, and exclusions"
+
+  free_look_period:
+    note: "Typically 10-30 days to review and cancel for full refund"
+
+  claim_process:
+    note: "Must specify: how to file, documentation required, timeframes for decisions"
+
+  exclusion_clauses:
+    note: "Exclusions must be clearly listed — not buried in fine print"
+
+illegal_clauses:
+  - description: "Vague exclusions allowing arbitrary claim denial"
+    severity: ILLEGAL
+    note: "Courts interpret ambiguous policy language against the insurer (contra proferentem)"
+
+  - description: "Misrepresenting coverage during sales process"
+    severity: ILLEGAL
+    note: "Can constitute insurance fraud or bad faith"
+
+commonly_unfair_not_illegal:
+  - description: "Excessively long waiting periods for pre-existing conditions"
+    note: "Legal but should be clearly disclosed — ACA limits for health insurance"
+
+  - description: "Unlimited annual premium increases"
+    note: "Ask about rate increase history and any caps"

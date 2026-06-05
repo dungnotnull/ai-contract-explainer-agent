@@ -1,0 +1,34 @@
+{
+  "name": "ai-contract-explainer-agent",
+  "version": "0.1.0",
+  "description": "Trợ lý bình dân hóa văn bản pháp lý và hợp đồng — AI that translates legal language into everyday Vietnamese",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "analyze": "ts-node --project tsconfig.json -r tsconfig-paths/register src/agents/orchestrator.ts",
+    "update-knowledge": "ts-node --project tsconfig.json -r tsconfig-paths/register src/agents/knowledge-updater/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.33.0",
+    "chromadb": "^1.9.0",
+    "formidable": "^3.5.1",
+    "js-yaml": "^4.1.0",
+    "next": "^14.2.0",
+    "pdf-parse": "^1.1.1",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/formidable": "^3.5.1",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.12.0",
+    "@types/pdf-parse": "^1.1.4",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,50 @@
+contract_type: "RENTAL"
+
+patterns:
+  - id: "rental_asymmetric_termination"
+    trigger_phrase: "terminate"
+    default_risk: "HIGH"
+    quick_explanation: "Asymmetric termination notice periods — landlord needs 7 days, tenant needs 60 days"
+    context_dependent: true
+
+  - id: "rental_vague_fees"
+    trigger_phrase: "additional charges"
+    default_risk: "MEDIUM"
+    quick_explanation: "Vague fee language — landlord could add charges at any time"
+    context_dependent: true
+
+  - id: "rental_auto_renewal"
+    trigger_phrase: "renewal"
+    default_risk: "MEDIUM"
+    quick_explanation: "Automatic renewal with unfavorable terms — could lock you in without realizing"
+    context_dependent: true
+
+  - id: "rental_vague_deposit"
+    trigger_phrase: "security deposit"
+    default_risk: "HIGH"
+    quick_explanation: "Vague deposit deduction criteria — easy to lose your deposit arbitrarily"
+    context_dependent: true
+
+  - id: "rental_eviction_short_notice"
+    trigger_phrase: "vacate"
+    default_risk: "HIGH"
+    quick_explanation: "Eviction notice under 30 days may violate state landlord-tenant laws"
+    context_dependent: true
+
+  - id: "rental_cut_utilities"
+    trigger_phrase: "utilities"
+    default_risk: "HIGH"
+    quick_explanation: "Shutting off utilities to force move-out is illegal constructive eviction"
+    context_dependent: false
+
+  - id: "rental_price_increase_mid_contract"
+    trigger_phrase: "increase"
+    default_risk: "MEDIUM"
+    quick_explanation: "Mid-lease rent increase is typically invalid unless explicitly allowed in the lease"
+    context_dependent: true
+
+  - id: "rental_deposit_over_2months"
+    trigger_phrase: "deposit"
+    default_risk: "MEDIUM"
+    quick_explanation: "Security deposit over 2 months' rent is unusual"
+    context_dependent: true

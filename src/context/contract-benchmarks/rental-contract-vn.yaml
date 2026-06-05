@@ -1,0 +1,39 @@
+contract_type: "Residential Lease Agreement"
+governing_law: "State landlord-tenant laws + local housing codes"
+effective_date: "N/A — jurisdiction dependent"
+
+minimum_standards:
+  tenant_rights:
+    eviction_notice:
+      note: "Typically 30-60 days notice for no-fault evictions; shorter for lease violations"
+
+    deposit_return:
+      note: "Most states require return within 14-30 days after move-out"
+      deduction_rules: "Landlord can only deduct for damage beyond normal wear and tear plus unpaid rent"
+
+    maintenance_responsibility:
+      major_repairs: "Landlord is responsible (structure, major systems, habitability)"
+      minor_repairs: "Tenant typically responsible for minor upkeep (light bulbs, basic cleaning)"
+
+    habitability:
+      note: "Landlord must maintain premises in livable condition — heating, plumbing, electricity, safety"
+
+illegal_clauses:
+  - description: "Raising rent during a fixed-term lease without a specific escalation clause"
+    severity: ILLEGAL
+    unless: "The lease explicitly allows mid-term increases with clear terms"
+
+  - description: "Shutting off utilities to force a tenant out"
+    severity: ILLEGAL
+    note: "Considered a constructive eviction — illegal in all jurisdictions"
+
+  - description: "Refusing to return deposit without itemized deductions"
+    severity: ILLEGAL
+    note: "Most states require written itemization of deposit deductions"
+
+commonly_unfair_not_illegal:
+  - description: "Asymmetric termination notice periods"
+    note: "Landlord requires 7 days but tenant requires 60 days — unfair but often legal"
+
+  - description: "Security deposit > 2 months' rent"
+    note: "Some states cap deposits at 1-2 months; over 2 months is unusual"

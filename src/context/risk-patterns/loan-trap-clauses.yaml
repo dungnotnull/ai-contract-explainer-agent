@@ -1,0 +1,38 @@
+contract_type: "LOAN"
+
+patterns:
+  - id: "loan_precomputed_interest"
+    trigger_phrase: "precomputed"
+    default_risk: "HIGH"
+    quick_explanation: "Precomputed interest — you pay interest on money you've already returned; actual APR is nearly double"
+    context_dependent: false
+
+  - id: "loan_prepayment_penalty"
+    trigger_phrase: "prepayment"
+    default_risk: "MEDIUM"
+    quick_explanation: "Prepayment penalty — check if the fee is reasonable"
+    context_dependent: true
+
+  - id: "loan_late_fee_compound"
+    trigger_phrase: "late"
+    default_risk: "HIGH"
+    quick_explanation: "Compound late fees can spiral quickly — one missed payment can trigger heavy penalties"
+    context_dependent: true
+
+  - id: "loan_auto_renewal_rate"
+    trigger_phrase: "renewal"
+    default_risk: "HIGH"
+    quick_explanation: "Automatic renewal at a higher rate — could trap you in a more expensive loan"
+    context_dependent: true
+
+  - id: "loan_hidden_insurance"
+    trigger_phrase: "insurance"
+    default_risk: "MEDIUM"
+    quick_explanation: "Mandatory bundled insurance increases the actual cost of borrowing"
+    context_dependent: true
+
+  - id: "loan_interest_over_cap"
+    trigger_phrase: "APR"
+    default_risk: "HIGH"
+    quick_explanation: "APR may exceed state usury limits — excess interest may be void"
+    context_dependent: true

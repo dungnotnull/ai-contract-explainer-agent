@@ -1,0 +1,44 @@
+contract_type: "LABOR"
+
+patterns:
+  - id: "labor_fine_early_quit"
+    trigger_phrase: "liquidated damages"
+    default_risk: "HIGH"
+    quick_explanation: "Penalty for early resignation — may be unenforceable under state labor laws and public policy"
+    context_dependent: true
+
+  - id: "labor_deposit"
+    trigger_phrase: "deposit"
+    default_risk: "HIGH"
+    quick_explanation: "Requiring deposits from employees is generally unenforceable and may violate labor codes"
+    context_dependent: false
+
+  - id: "labor_non_compete"
+    trigger_phrase: "non-compete"
+    default_risk: "MEDIUM"
+    quick_explanation: "Non-compete clause may be overly broad or unenforceable without geographic limit and compensation"
+    context_dependent: true
+
+  - id: "labor_probation_over_90"
+    trigger_phrase: "probation"
+    default_risk: "MEDIUM"
+    quick_explanation: "Probation period over 90 days for non-executive roles is unusual"
+    context_dependent: true
+
+  - id: "labor_overtime_unpaid"
+    trigger_phrase: "overtime"
+    default_risk: "MEDIUM"
+    quick_explanation: "Check if overtime pay meets FLSA requirements (1.5x for non-exempt, over 40hrs/week)"
+    context_dependent: true
+
+  - id: "labor_salary_below_minimum"
+    trigger_phrase: "wage"
+    default_risk: "LOW"
+    quick_explanation: "Verify wage meets federal and state minimum wage requirements"
+    context_dependent: true
+
+  - id: "labor_vacation_under_10"
+    trigger_phrase: "vacation"
+    default_risk: "MEDIUM"
+    quick_explanation: "Less than 10 days paid vacation is below standard for professional roles"
+    context_dependent: true

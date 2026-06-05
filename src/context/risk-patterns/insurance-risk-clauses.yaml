@@ -1,0 +1,32 @@
+contract_type: "INSURANCE"
+
+patterns:
+  - id: "insurance_vague_exclusion"
+    trigger_phrase: "exclusion"
+    default_risk: "HIGH"
+    quick_explanation: "Vague exclusion clauses — claims could be denied without clear reason"
+    context_dependent: true
+
+  - id: "insurance_claim_complexity"
+    trigger_phrase: "claim"
+    default_risk: "MEDIUM"
+    quick_explanation: "Complex claims process — easy to be denied for minor documentation issues"
+    context_dependent: false
+
+  - id: "insurance_premium_increase"
+    trigger_phrase: "premium"
+    default_risk: "MEDIUM"
+    quick_explanation: "Unlimited annual premium increases — costs could exceed projections"
+    context_dependent: true
+
+  - id: "insurance_waiting_period"
+    trigger_phrase: "waiting period"
+    default_risk: "MEDIUM"
+    quick_explanation: "Excessively long waiting periods — especially for pre-existing conditions"
+    context_dependent: true
+
+  - id: "insurance_non_renewal"
+    trigger_phrase: "renewal"
+    default_risk: "HIGH"
+    quick_explanation: "Insurer can refuse renewal after you file a claim"
+    context_dependent: true

@@ -1,0 +1,32 @@
+contract_type: "FRANCHISE"
+
+patterns:
+  - id: "franchise_exclusive_supply"
+    trigger_phrase: "exclusive supplier"
+    default_risk: "HIGH"
+    quick_explanation: "Required purchases from franchisor at potentially above-market prices"
+    context_dependent: true
+
+  - id: "franchise_unilateral_change"
+    trigger_phrase: "operating standards"
+    default_risk: "MEDIUM"
+    quick_explanation: "Franchisor can unilaterally change standards — may increase your costs"
+    context_dependent: true
+
+  - id: "franchise_excessive_fees"
+    trigger_phrase: "royalty"
+    default_risk: "MEDIUM"
+    quick_explanation: "Check total fees (initial + royalty + marketing) are reasonable for the industry"
+    context_dependent: true
+
+  - id: "franchise_post_term_noncompete"
+    trigger_phrase: "non-compete"
+    default_risk: "HIGH"
+    quick_explanation: "Post-termination non-compete may be overly broad — negotiate time and scope limits"
+    context_dependent: true
+
+  - id: "franchise_termination_no_cure"
+    trigger_phrase: "immediate termination"
+    default_risk: "HIGH"
+    quick_explanation: "Immediate termination without cure period — risk of losing entire investment"
+    context_dependent: true
